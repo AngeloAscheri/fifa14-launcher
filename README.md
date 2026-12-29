@@ -72,7 +72,7 @@ Para sacarlo en Windows: *Configuración > Aplicaciones > FIFA 14 Históricos > 
 |---|---|
 | ![Argentina 26/27](capturas/argentina-2627.jpg)<br>Argentina 26/27 | ![España 26/27](capturas/espana-2627.jpg)<br>España 26/27 |
 | ![Argentina 1986 y Alemania 1986](capturas/argentina-1986-alemania-1986.jpg)<br>Argentina 1986 y Alemania 1986 | ![Brasil 1970 e Italia 1970](capturas/brasil-1970-italia-1970.jpg)<br>Brasil 1970 e Italia 1970 |
-| ![San Lorenzo 1988 y Estudiantes 2009](capturas/san-lorenzo-1988-estudiantes-2009.jpg)<br>San Lorenzo 1988 y Estudiantes 2009 | ![Celta y Deportivo 26/27](capturas/celta-deportivo-2627.jpg)<br>Celta y Deportivo 26/27 |
+| ![Racing 2001 e Independiente 2002](capturas/racing-2001-independiente-2002.jpg)<br>Racing 2001 e Independiente 2002 | ![Celta y Deportivo 26/27](capturas/celta-deportivo-2627.jpg)<br>Celta y Deportivo 26/27 |
 | ![El Monumental de los 90](capturas/monumental-90.jpg)<br>El Monumental de los 90 | ![Balón de Oro en el Modo Carrera](capturas/balon-de-oro.jpg)<br>Balón de Oro en el Modo Carrera |
 
 ---
